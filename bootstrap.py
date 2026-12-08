@@ -58,7 +58,7 @@ def main():
         subprocess.run([str(PYTHON),'-m','pip','install','-r',str(requirement)],env=env,check=True)
         stamp.write_text(digest)
     if sys.platform=='darwin':
-        from setup_macos import build
+        from scripts.setup_macos import build
         build(reminders=False)
     if args.install_only:return
     def launch_browser():
