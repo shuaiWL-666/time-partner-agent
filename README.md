@@ -18,7 +18,7 @@ python3 bootstrap.py
 
 如果系统的 `python3` 版本较旧，改用 `python3.12` 执行上述命令。
 
-这是私有仓库：新设备需要用有仓库权限的 GitHub 账号登录 Git/GitHub Desktop，也可以在 GitHub 页面 Download ZIP 后解压启动。
+这是公开仓库：老师和其他人无需登录即可查看源码。可直接使用上面的 git clone 命令，或在仓库首页点击 Code → Download ZIP，解压后按说明启动。
 
 启动器会在本项目内创建 `.venv`、安装依赖；在 Mac 上编译钥匙串桥接，然后打开：
 
